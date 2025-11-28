@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>올바른 약 사용 가이드</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            padding: 24px 16px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0 0 8px 0;
+            font-size: 1.8rem;
+        }
+
+        header p {
+            margin: 0;
+            font-size: 0.95rem;
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 0 16px 40px 16px;
+        }
+
+        .section-title {
+            margin-top: 32px;
+            margin-bottom: 8px;
+            font-size: 1.2rem;
+            font-weight: 600;
+        }
+
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 16px;
+            margin-top: 8px;
+        }
+
+        .card {
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 16px;
+        }
+
+        .card h3 {
+            margin-top: 0;
+            margin-bottom: 8px;
+            font-size: 1.05rem;
+        }
+
+        .card ul {
+            padding-left: 18px;
+            margin: 0;
+        }
+
+        .badge-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 8px;
+        }
+
+        .badge {
+            border-radius: 999px;
+            padding: 4px 10px;
+            font-size: 0.8rem;
+            border: 1px solid #d0d0d0;
+        }
+
+        nav {
+            text-align: center;
+            padding: 8px 16px 16px 16px;
+        }
+
+        nav a {
+            margin: 0 6px;
+            font-size: 0.85rem;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .pill {
+            display: inline-block;
+            padding: 6px 10px;
+            border-radius: 999px;
+            border: 1px solid #e0e0e0;
+            font-size: 0.8rem;
+            margin-top: 8px;
+        }
+
+        .footer {
+            font-size: 0.8rem;
+            text-align: center;
+            padding: 16px;
+            border-top: 1px solid #f0f0f0;
+        }
+
+        @media (max-width: 480px) {
+            header h1 {
+                font-size: 1.4rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>올바른 약 사용 가이드</h1>
+        <p>약을 쉽게 먹지 말고, 정확하게 먹기 위한 한 페이지 안내입니다.</p>
+    </header>
+
+    <nav>
+        <a href="#what">약물 오남용이란?</a>
+        <a href="#painkillers">진통제 안전 복용</a>
+        <a href="#antibiotics">항생제 사용 원칙</a>
+        <a href="#mix">카페인·여러 약 병용</a>
+        <a href="#check">셀프 체크리스트</a>
+        <a href="#quiz">간단 퀴즈</a>
+    </nav>
+
+    <div class="container">
+        <section id="what">
+            <div class="section-title">약물 오남용이란?</div>
+            <p>
+                약물 오남용은 의사 처방이나 사용 설명서를 따르지 않고,
+                임의로 약의 용량과 기간을 조절하거나, 여러 약을 동시에 복용하면서
+                상호작용을 고려하지 않는 행동을 말합니다.
+            </p>
+            <div class="badge-row">
+                <span class="badge">임의 증량</span>
+                <span class="badge">임의 감량</span>
+                <span class="badge">중복 처방</span>
+                <span class="badge">여러 약 동시 복용</span>
+            </div>
+        </section>
+
+        <section id="painkillers">
+            <div class="section-title">진통제, 이렇게 먹어야 안전합니다</div>
+            <div class="card-grid">
+                <div class="card">
+                    <h3>기본 원칙</h3>
+                    <ul>
+                        <li>하루 최대 복용량과 간격을 반드시 확인합니다.</li>
+                        <li>여러 종류의 진통제를 동시에 먹지 않습니다.</li>
+                        <li>일주일 이상 계속 먹어야 한다면 반드시 의사와 상의합니다.</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>주의해야 할 상황</h3>
+                    <ul>
+                        <li>알코올을 자주 마시는 경우</li>
+                        <li>간·신장 질환이 있는 경우</li>
+                        <li>다른 약(감기약, 해열제 등)을 함께 복용하는 경우</li>
+                    </ul>
+                </div>
+            </div>
+            <span class="pill">“버티기 위해 진통제를 계속 먹는 습관”이 가장 위험합니다.</span>
+        </section>
+
+        <section id="antibiotics">
+            <div class="section-title">항생제, 왜 중간에 끊으면 안 될까요?</div>
+            <div class="card-grid">
+                <div class="card">
+                    <h3>항생제 사용 원칙</h3>
+                    <ul>
+                        <li>처방된 기간과 횟수를 끝까지 지킵니다.</li>
+                        <li>증상이 좋아져도 임의로 중단하지 않습니다.</li>
+                        <li>남은 항생제를 다음에 다시 먹지 않습니다.</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>잘못된 사용의 결과</h3>
+                    <ul>
+                        <li>균이 완전히 사라지지 않아 재발할 수 있습니다.</li>
+                        <li>항생제에 잘 듣지 않는 균(내성균)이 생길 수 있습니다.</li>
+                        <li>심각한 감염으로 이어져 입원 치료가 필요할 수 있습니다.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="mix">
+            <div class="section-title">카페인 음료·여러 약을 함께 먹을 때</div>
+            <div class="card-grid">
+                <div class="card">
+                    <h3>청소년·대학생이 주의할 점</h3>
+                    <ul>
+                        <li>카페인 음료와 감기약, 진통제를 함께 복용하지 않습니다.</li>
+                        <li>시험 기간에 과도한 카페인과 약물을 반복적으로 사용하지 않습니다.</li>
+                        <li>졸음을 쫓기 위해 약을 찾기보다, 수면과 휴식을 먼저 챙깁니다.</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>노인이 주의할 점</h3>
+                    <ul>
+                        <li>여러 병원에서 처방받은 약은 약사에게 모두 보여줍니다.</li>
+                        <li>약 봉투는 섞어두지 말고, 약 이름과 복용 시간을 적어둡니다.</li>
+                        <li>어지럼증, 두통, 구역감이 생기면 누구에게 말하지 말고 바로 상담합니다.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="check">
+            <div class="section-title">내 복약 습관 셀프 체크리스트</div>
+            <p>해당되는 문항이 하나라도 있다면, 약물 사용을 다시 점검해 보는 것이 좋습니다.</p>
+            <ul>
+                <li>약을 먹다가 “괜찮아진 것 같아서” 중간에 끊은 적이 있다.</li>
+                <li>처방받은 용량보다 조금 더 많이 먹은 적이 있다.</li>
+                <li>가족이나 친구에게 내 약을 나누어 준 적이 있다.</li>
+                <li>최근 한 달 사이에 진통제나 감기약을 거의 매일 먹었다.</li>
+                <li>여러 병원에서 처방받은 약을 한 번에 먹고 있다.</li>
+            </ul>
+        </section>
+
+        <section id="quiz">
+            <div class="section-title">간단 복약 퀴즈</div>
+            <p>아래 문장을 읽고 맞는지 틀린지 생각해 보세요.</p>
+            <ol>
+                <li>감기 증상이 좋아지면 항생제는 바로 끊어도 된다.</li>
+                <li>진통제를 하루 최대 용량보다 조금 넘겨 먹어도 큰 문제는 없다.</li>
+                <li>여러 병원에서 처방받은 약이라도 약사에게 모두 보여주는 것이 좋다.</li>
+            </ol>
+            <p>정답: 1번과 2번은 틀린 말이고, 3번은 맞는 말입니다.</p>
+        </section>
+    </div>
+
+    <div class="footer">
+        이 페이지는 지역사회 약물 오남용 예방을 위한 교육 자료입니다. <br>
+        개인의 증상과 복약에 대한 최종 판단은 반드시 의료진과 상담 후 결정해야 합니다.
+    </div>
+</body>
+</html>
